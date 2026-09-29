@@ -1,128 +1,162 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — RELATED</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #fafafa; color: #1a1a1a; }
-    .header { background: #111; color: #fff; padding: 20px 24px; display: flex; align-items: center; gap: 14px; }
-    .logo { font-size: 22px; font-weight: 900; letter-spacing: 2px; }
-    .logo span { color: #c0001a; }
-    .badge { background: #c0001a; color: #fff; font-size: 10px; font-weight: 900; padding: 3px 8px; border-radius: 4px; letter-spacing: 1px; }
-    .container { max-width: 720px; margin: 0 auto; padding: 40px 24px 80px; }
-    .doc-title { font-size: 28px; font-weight: 900; color: #111; margin-bottom: 4px; }
-    .company { font-size: 14px; font-weight: 700; color: #374151; margin-top: 20px; }
-    .meta { font-size: 13px; color: #6b7280; line-height: 1.6; }
-    .updated { font-size: 12px; color: #9ca3af; margin-top: 6px; margin-bottom: 32px; font-style: italic; }
-    h2 { font-size: 16px; font-weight: 800; color: #111; margin-top: 28px; margin-bottom: 10px; padding-bottom: 6px; border-bottom: 2px solid #f3f4f6; }
-    p { font-size: 14px; color: #374151; line-height: 1.7; margin-bottom: 10px; }
-    ul { margin: 8px 0 12px 20px; }
-    ul li { font-size: 14px; color: #374151; line-height: 1.7; margin-bottom: 4px; }
-    .highlight { background: #f5f3ff; border-left: 3px solid #6b46c1; padding: 14px 16px; border-radius: 0 8px 8px 0; margin: 12px 0; }
-    .highlight p { margin: 0; color: #4c1d95; font-weight: 600; }
-    .footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid #e5e7eb; text-align: center; font-size: 12px; color: #9ca3af; font-style: italic; }
-    .lang-switch { text-align: right; margin-bottom: 20px; }
-    .lang-switch a { color: #6b46c1; font-size: 13px; text-decoration: none; font-weight: 600; }
-    a { color: #6b46c1; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy - RELATED</title>
+<meta name="description" content="Privacy Policy of RELATED - a platform connecting event organisers with vetted professionals.">
+<!--
+  ⚠️ This file mirrors related-web/src/app/privacy/page.tsx (Bulgarian).
+  Last synchronised: 29 September 2026.
+  The Bulgarian version is the authoritative one. If you change one,
+  change the other in the same sitting - a privacy policy that says two
+  different things in two languages is worse than one language only.
+-->
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#fafaf8;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#14120f}
+  .bar{background:#12261c;padding:18px 24px;display:flex;align-items:center;gap:14px}
+  .bar a{text-decoration:none;font-size:20px;font-weight:800;color:#fff;letter-spacing:1px}
+  .tag{background:#3d7a56;color:#fff;font-size:10px;font-weight:700;padding:3px 8px;border-radius:4px;letter-spacing:1px}
+  .wrap{max-width:720px;margin:0 auto;padding:40px 24px 80px}
+  .lang{text-align:right;margin-bottom:20px}
+  .lang a{color:#2f6b46;font-size:13px;text-decoration:none;font-weight:600}
+  h1{font-size:28px;font-weight:800;margin:0 0 4px}
+  h2{font-size:16px;font-weight:800;margin:28px 0 10px;padding-bottom:6px;border-bottom:2px solid #f0ece0}
+  .co{font-size:14px;font-weight:700;color:#374151;margin-top:20px;margin-bottom:0}
+  .meta{font-size:13px;color:#6b7280;line-height:1.6;margin:0}
+  .meta a{color:#2f6b46}
+  .upd{font-size:12px;color:#9ca3af;margin:6px 0 32px;font-style:italic}
+  p{font-size:14px;color:#374151;line-height:1.7;margin:0 0 10px}
+  ul{margin:8px 0 12px 20px;padding:0}
+  li{font-size:14px;color:#374151;line-height:1.7;margin-bottom:4px}
+  a{color:#2f6b46}
+  .box{background:#e8f5ec;border-left:3px solid #2f6b46;padding:14px 16px;border-radius:0 8px 8px 0;margin:12px 0}
+  .box p{margin:0;color:#1a4a2e;font-weight:600}
+  footer{margin-top:60px;padding-top:20px;border-top:1px solid #e5e7eb;text-align:center;font-size:12px;color:#9ca3af;font-style:italic}
+</style>
 </head>
 <body>
-  <div class="header">
-    <div class="logo">RELATED <span>APP</span></div>
-    <div class="badge">LEGAL</div>
-  </div>
 
-  <div class="container">
-    <div class="lang-switch"><a href="privacy.html">🇧🇬 Български</a></div>
+<div class="bar">
+  <a href="https://www.relatedapp.net/">RELATED</a>
+  <span class="tag">LEGAL</span>
+</div>
 
-    <h1 class="doc-title">Privacy Policy</h1>
-    <p class="company">Studio Spotlight .net Ltd.</p>
-    <p class="meta">Company ID (EIK): 201153652 | Address: v. Dunavtsi 6145, 7 Krairechen St., Bulgaria</p>
-    <p class="meta">Email: <a href="mailto:hello.relatedapp@gmail.com">hello.relatedapp@gmail.com</a></p>
-    <p class="updated">Last updated: March 23, 2026</p>
+<div class="wrap">
+  <div class="lang"><a href="https://www.relatedapp.net/privacy">🇧🇬 Българска версия</a></div>
 
-    <h2>1. What Personal Data We Collect</h2>
-    <ul>
-      <li>First and last name</li>
-      <li>Email address (password stored as a hash by Firebase Auth)</li>
-      <li>Event data (date, type, guest count, location, budget)</li>
-      <li>Professional data for specialists (category, description, prices, portfolio photos)</li>
-      <li>Chat messages, inquiries and offers</li>
-      <li>Banking details for professionals (IBAN, bank name, account holder) — for payment purposes only</li>
-      <li>Technical data (device type, OS version)</li>
-    </ul>
+  <h1>Privacy Policy</h1>
+  <p class="co">Studio Spotlight .net Ltd („Студио Спотлайт .нет" ЕООД)</p>
+  <p class="meta">Company ID (ЕИК): 201153652 | Address: Dunavtsi 6145, 7 Krairechna St., Bulgaria</p>
+  <p class="meta">Email: <a href="mailto:hello.relatedapp@gmail.com">hello.relatedapp@gmail.com</a></p>
+  <p class="upd">Last updated: 29 September 2026</p>
 
-    <h2>2. Purposes of Processing</h2>
-    <ul>
-      <li>Providing the service connecting organizers and professionals</li>
-      <li>Processing inquiries, offers and contracts</li>
-      <li>Sending important notifications and alerts</li>
-      <li>Email verification upon registration</li>
-      <li>Improving and developing the application</li>
-      <li>Processing payments through Stripe</li>
-      <li>Compliance with legal obligations</li>
-    </ul>
+  <h2>1. What personal data do we collect?</h2>
+  <ul>
+    <li>First and last name</li>
+    <li>Email address (the password is stored hashed by Firebase Auth)</li>
+    <li>Phone number, if you provide one</li>
+    <li>Event details (date, type, number of guests, location, budget)</li>
+    <li>Professional details for specialists (category, description, prices, portfolio photos and videos, company ID for registered companies, social media links)</li>
+    <li>Chat messages, enquiries and offers</li>
+    <li>Reviews you leave, and the specialists' replies to them</li>
+    <li>Bank details for specialists (IBAN, bank, account holder) - solely for payment purposes</li>
+    <li><strong>Technical data:</strong> device type, operating system version, IP address, and the approximate city and country derived from that IP address</li>
+    <li>Sign-in records (date, time, platform - website or app)</li>
+    <li>Website visit data: which pages you opened and which site you came from. From the referring address we keep only the domain (e.g. "facebook.com"), never the full URL - it may carry personal data in its parameters.</li>
+  </ul>
+  <p>Visits are also counted for people without an account. In that case we do not know who you are - see section 12.</p>
 
-    <h2>3. Legal Basis (GDPR)</h2>
-    <ul>
-      <li><strong>Consent</strong> — upon registration and for marketing communications</li>
-      <li><strong>Contract performance</strong> — to provide the service</li>
-      <li><strong>Legitimate interest</strong> — for security and service improvement</li>
-      <li><strong>Legal obligation</strong> — when required by competent authorities</li>
-    </ul>
+  <h2>2. Why do we process this data?</h2>
+  <ul>
+    <li>Providing the service that connects organisers with specialists</li>
+    <li>Handling enquiries, offers and contracts</li>
+    <li>Sending important notices and notifications</li>
+    <li>Verifying the email address at registration</li>
+    <li>Improving and developing the application</li>
+    <li>Processing payments through Stripe</li>
+    <li>Showing "online" status and a specialist's approximate city</li>
+    <li>Visit statistics - which pages are viewed and where visitors come from</li>
+    <li>Detecting abuse - fake profiles, fake deals and untrue reviews (see section 11)</li>
+    <li>Complying with legal obligations</li>
+  </ul>
 
-    <h2>4. Third Parties and Data Processors</h2>
-    <ul>
-      <li><strong>Google Firebase</strong> — data storage and authentication. EU servers (europe-west1). <a href="https://firebase.google.com/support/privacy" target="_blank">Privacy Policy</a></li>
-      <li><strong>Stripe</strong> — payment processing. We do not store full card details. <a href="https://stripe.com/privacy" target="_blank">Privacy Policy</a></li>
-      <li><strong>Apple / Google</strong> — app distribution and in-app purchases</li>
-    </ul>
-    <p>We do not sell or share personal data with advertisers or other third parties.</p>
+  <h2>3. Legal basis (GDPR)</h2>
+  <ul>
+    <li><strong>Consent</strong> - at registration and for marketing messages</li>
+    <li><strong>Performance of a contract</strong> - to provide the service</li>
+    <li><strong>Legitimate interest</strong> - platform security, detection of abuse, and service improvement</li>
+    <li><strong>Legal obligation</strong> - when required by the competent authorities</li>
+  </ul>
 
-    <h2>5. International Data Transfers</h2>
-    <p>Data is primarily stored in the EU (Firebase europe-west1). If transfer outside the EU is necessary, it is carried out with appropriate safeguards under GDPR (Standard Contractual Clauses).</p>
+  <h2>4. Third parties and processors</h2>
+  <ul>
+    <li><strong>Google Firebase</strong> - storage and authentication. Servers in the EU (europe-west1). <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Policy</a></li>
+    <li><strong>Stripe</strong> - payment processing. We do not store card data. <a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer">Policy</a></li>
+    <li><strong>Apple / Google</strong> - distribution and in-app purchases</li>
+    <li><strong>Vercel</strong> - hosting of the website and the admin panel. <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Policy</a></li>
+    <li><strong>Cloudinary</strong> - storage and processing of portfolio photos and videos. <a href="https://cloudinary.com/privacy" target="_blank" rel="noopener noreferrer">Policy</a></li>
+    <li><strong>Resend</strong> - delivery of the emails we send you. <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Policy</a></li>
+    <li><strong>Expo</strong> - delivery of push notifications to the mobile app. <a href="https://expo.dev/privacy" target="_blank" rel="noopener noreferrer">Policy</a></li>
+    <li><strong>ipapi.co</strong> - determines the approximate city and country from an IP address. Your IP address reaches ipapi.co as part of that request. <a href="https://ipapi.co/privacy/" target="_blank" rel="noopener noreferrer">Policy</a></li>
+  </ul>
+  <p>We do not sell or disclose personal data to advertisers or other third parties.</p>
 
-    <h2>6. Data Retention</h2>
-    <ul>
-      <li>Active accounts — for as long as the account is active</li>
-      <li>Upon account deletion — data is erased within 30 days</li>
-      <li>Financial data — up to 5 years under accounting legislation</li>
-      <li>Backup copies — up to 90 days after deletion</li>
-    </ul>
+  <h2>5. Transfers outside the EU</h2>
+  <p>The core data is stored in the EU - Firebase Firestore runs in the europe-west1 region.</p>
+  <p>Some of the services listed above (Stripe, Resend, Expo, Cloudinary, Vercel, ipapi.co) are established outside the EU or operate servers outside the EU. Transfers to them are made under appropriate safeguards pursuant to the GDPR - standard contractual clauses and/or the EU-U.S. Data Privacy Framework.</p>
 
-    <h2>7. Children's Privacy</h2>
-    <p>RELATED is intended exclusively for users aged 18 and over. We do not knowingly collect data from persons under 18. If such an account is identified, it will be immediately terminated.</p>
+  <h2>6. Retention periods</h2>
+  <ul>
+    <li>Active accounts - for as long as the account is active</li>
+    <li>On account deletion - data is erased within 30 days</li>
+    <li>Financial data - up to 5 years, as required by accounting legislation</li>
+    <li>Backups - up to 90 days after deletion</li>
+    <li>Technical data (IP addresses, city and country by IP, sign-in records) - up to 12 months, after which it is erased</li>
+    <li>Visit records for people without an account - up to 30 minutes in the "live" list, after which only aggregate statistics remain, with no link to an individual</li>
+  </ul>
 
-    <h2>8. Your Rights under GDPR</h2>
-    <ul>
-      <li><strong>Access</strong> — obtain a copy of your data</li>
-      <li><strong>Rectification</strong> — correct inaccurate data</li>
-      <li><strong>Erasure</strong> — the "right to be forgotten"</li>
-      <li><strong>Restriction</strong> — limit processing of your data</li>
-      <li><strong>Portability</strong> — receive your data in machine-readable format</li>
-      <li><strong>Objection</strong> — object to processing based on legitimate interest</li>
-      <li><strong>Withdrawal of consent</strong> — at any time, without affecting prior lawful processing</li>
-    </ul>
-    <div class="highlight">
-      <p>To exercise your rights, contact us at: hello.relatedapp@gmail.com<br>We respond within 30 days.</p>
-    </div>
-    <p>You have the right to lodge a complaint with the Bulgarian <a href="https://www.cpdp.bg" target="_blank">Commission for Personal Data Protection (CPDP)</a>.</p>
+  <h2>7. Children's data</h2>
+  <p>RELATED is intended exclusively for persons over 18. We do not knowingly collect data from persons under 18. If such an account is identified, it will be terminated immediately.</p>
 
-    <h2>9. Payments and Financial Data</h2>
-    <p>Payments are processed by Stripe. We do not store full payment card details. Professionals' IBAN data is stored solely for the purpose of calculating and displaying payments within the platform.</p>
+  <h2>8. Your rights under the GDPR</h2>
+  <ul>
+    <li><strong>Access</strong> - to obtain a copy of your data</li>
+    <li><strong>Rectification</strong> - to correct inaccurate data</li>
+    <li><strong>Erasure</strong> - the "right to be forgotten"</li>
+    <li><strong>Restriction</strong> - to restrict processing</li>
+    <li><strong>Portability</strong> - to receive your data in a machine-readable format</li>
+    <li><strong>Objection</strong> - to processing based on legitimate interest</li>
+    <li><strong>Withdrawal of consent</strong> - at any time</li>
+  </ul>
+  <div class="box"><p>To exercise your rights, write to: hello.relatedapp@gmail.com<br>We respond within 30 days.</p></div>
+  <p>You have the right to lodge a complaint with the Bulgarian <a href="https://www.cpdp.bg" target="_blank" rel="noopener noreferrer">Commission for Personal Data Protection (CPDP)</a>.</p>
 
-    <h2>10. Data Security</h2>
-    <p>We implement technical and organizational measures to protect personal data, including encryption in transit (HTTPS/TLS) and access controls. In the event of a data breach, we will notify affected users and the CPDP within the timeframe required by GDPR.</p>
+  <h2>9. Payments and financial data</h2>
+  <p>Payments are processed by Stripe. We do not store full card details. Specialists' IBAN details are stored solely to calculate payments within the platform.</p>
 
-    <h2>11. Cookies and Tracking</h2>
-    <p>The application does not use cookies. Firebase may collect anonymous technical data for app stability and performance monitoring.</p>
+  <h2>10. Data security</h2>
+  <p>We apply technical and organisational measures to protect personal data, including encryption in transit (HTTPS/TLS) and access control. In the event of a security breach we will notify the affected individuals and the CPDP within the statutory period.</p>
 
-    <h2>12. Changes to This Policy</h2>
-    <p>We will notify users of material changes through the app. We recommend reviewing the current version periodically.</p>
+  <h2>11. Detecting abuse</h2>
+  <p>The badges "Worked through RELATED" and "Proven specialist" are awarded after a real deal with a client review. For them to mean anything, we check whether the deal is genuine.</p>
+  <p>To that end we keep a list of the IP addresses used to sign in to each account and compare them - for example when a review comes from an account created minutes before the deal, from the same address as the specialist's. The check is performed by an administrator, not automatically, and a matching IP address on its own does not decide anything: everyone in a single home, office or mobile network shares one address.</p>
+  <p>The legal basis is legitimate interest - the platform and its clients have an interest in reviews being genuine. You have the right to object to this processing (section 8).</p>
 
-    <div class="footer">© 2026 Studio Spotlight .net Ltd. — All rights reserved</div>
-  </div>
+  <h2>12. Cookies and tracking</h2>
+  <p><strong>We do not use cookies</strong> - neither our own, nor advertising, nor third-party ones. We have no Google Analytics, Meta Pixel or similar.</p>
+  <p>For visit statistics the website stores one random session number in the browser's memory (sessionStorage). It is not a cookie, contains nothing about you, and disappears as soon as you close the tab. Its only purpose is to avoid counting the same visit several times. Alongside it we record the page, the domain you came from, and a coarse device type (phone / tablet / computer). We do not profile people and we do not track anyone across websites.</p>
+  <p>Firebase may collect anonymous technical data about the stability of the application.</p>
+
+  <h2>13. Changes to this policy</h2>
+  <p>We will notify users through the application of any material changes. We recommend reviewing the current version regularly.</p>
+
+  <footer>
+    © 2026 Studio Spotlight .net Ltd - All rights reserved ·
+    <a href="https://www.relatedapp.net/terms">Terms of Service</a>
+  </footer>
+</div>
+
 </body>
 </html>
